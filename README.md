@@ -1,17 +1,23 @@
-# AgentScore — AI Technical Governance & Evaluation Track
+# AgentScore AI Governance Eval
 
-> **Enterprise AI agent evaluation, guardrail testing, and technical governance framework.**
+> Open evaluation lab for testing AI-agent alignment, safety, and governance.
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
+
+---
 
 ## Overview
-**AgentScore** addresses one of the biggest bottlenecks in enterprise AI adoption: moving LLM agents safely from prototype to production. It provides product and engineering leaders with a structured scoring framework to evaluate agent reliability, hallucination resistance, latency budgets, and human-in-the-loop escalation thresholds.
+
+**AgentScore AI Governance Eval** is an interactive web application designed to support the workflow described above.
 
 ## Key Capabilities
-- **Multi-Dimensional Agent Scoring:** Evaluates accuracy, guardrail compliance, tool-call determinism, and cost-per-task.
-- **Safety & Policy Guardrails:** Simulates prompt injection, PII leakage, and boundary-violation edge cases.
-- **Executive Readiness Dashboard:** Translates technical eval telemetry into release-readiness gates for product leaders.
+
+- **Focused Workflow:** Evaluate AI-agent behavior and governance signals.
+- **Useful Decisions:** Review alignment and safety-oriented results.
+- **Practical Outcomes:** Compare evaluations to guide responsible deployment.
 
 ## Tech Stack
-- **Frontend:** TypeScript, React, Tailwind CSS
-- **Architecture:** Rapid AI-native 0→1 prototype built by **Ronee Medhi** ([LinkedIn](https://www.linkedin.com/in/roneemedhi))
+
+- **Frontend:** React, TypeScript, Tailwind CSS, Vite
+- **Architecture:** Rapid AI-native 0→1 prototype built by **Ronee Medhi**
