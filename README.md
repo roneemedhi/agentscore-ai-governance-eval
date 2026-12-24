@@ -2,10 +2,8 @@
 
 > Open evaluation lab for testing AI-agent alignment, safety, and governance.
 
-🚀 **Live Interactive Demo:** [Launch App](https://productbyronee.me)  
+🚀 **Live Interactive Demo:** [Launch App](https://agentscore-ai-governance-eval.pages.dev/)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
-
----
 
 ## Overview
 
