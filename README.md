@@ -9,6 +9,8 @@ AgentScore is an evaluation workspace for checking AI-agent alignment, safety an
 
 ![AgentScore home screen, Judge alignment, with rubric and golden-set actions and an illustrative sample scorecard](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Who it is for
 
 Teams evaluating agents for internal or customer-facing use who need a repeatable scorecard rather than one-off impressions.
