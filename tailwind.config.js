@@ -13,8 +13,8 @@ export default {
         cocoa: { DEFAULT: '#3A2318', soft: '#5C3A28', fade: '#8A6A55' },
       },
       fontFamily: {
-        display: ['Shrikhand', 'cursive'],
-        body: ['Nunito', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: ['ui-rounded', 'Arial Rounded MT Bold', 'system-ui', 'sans-serif'],
+        body: ['ui-sans-serif', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
       },
       boxShadow: {
         pop: '4px 4px 0 0 #3A2318',

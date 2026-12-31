@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Play, RefreshCw, CheckCircle2, AlertTriangle, XCircle } from 'lucide-react';
 import { DEFAULT_METRICS, CRITERIA, type MetricBand } from '../data';
 import { useLocalStorage } from '../hooks/useLocalStorage';
+import { clampPercent, sanitizeResults } from '../logic.js';
 
 const STORAGE_KEY = 'agentscore.run-results';
 
@@ -39,7 +40,7 @@ function jitter(base: number, amp: number) {
 }
 
 export default function Metrics() {
-  const [results, setResults] = useLocalStorage<RunResults>(STORAGE_KEY, INITIAL);
+  const [results, setResults] = useLocalStorage<RunResults>(STORAGE_KEY, INITIAL, (v) => sanitizeResults(v, DEFAULT_METRICS));
   const [running, setRunning] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -116,7 +117,7 @@ export default function Metrics() {
                       <div
                         className="meter-fill h-full rounded-full"
                         style={{
-                          width: running ? '0%' : `${m.value}%`,
+                          width: running ? '0%' : `${clampPercent(m.value)}%`,
                           background: m.color,
                         }}
                       />
@@ -139,7 +140,7 @@ export default function Metrics() {
                       <div
                         className="meter-fill w-full rounded-t-lg"
                         style={{
-                          height: `${running ? 0 : Math.min(100, results.composite)}%`,
+                          height: `${running ? 0 : clampPercent(results.composite)}%`,
                           background: c.color,
                         }}
                       />
@@ -181,8 +182,8 @@ export default function Metrics() {
                   { label: 'Fail', value: results.failCount, bg: 'bg-cherry' },
                 ].map((s) => (
                   <div key={s.label} className={`rounded-xl border-[3px] border-cocoa p-2 ${s.bg}`}>
-                    <p className="font-display text-2xl text-cocoa">{running ? '–' : s.value}</p>
-                    <p className="text-[10px] font-extrabold uppercase tracking-widest text-cocoa">{s.label}</p>
+                    <p className={`font-display text-2xl ${s.label === 'Fail' ? 'text-white' : 'text-cocoa'}`}>{running ? '–' : s.value}</p>
+                    <p className={`text-[10px] font-extrabold uppercase tracking-widest ${s.label === 'Fail' ? 'text-white' : 'text-cocoa'}`}>{s.label}</p>
                   </div>
                 ))}
               </div>

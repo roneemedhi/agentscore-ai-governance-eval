@@ -47,7 +47,7 @@ export default function Footer() {
           </ul>
         </div>
         <div>
-          <h3 className="font-display text-lg text-hot-pink">How it works</h3>
+          <h3 className="font-display text-lg text-pink-hot">How it works</h3>
           <ol className="mt-4 space-y-2 text-sm font-semibold text-cream/75">
             <li>1. Build the judge rubric with weighted sliders.</li>
             <li>2. Log golden-set scenarios and review flags.</li>
