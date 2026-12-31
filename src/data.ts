@@ -37,7 +37,7 @@ export const CRITERIA: Criterion[] = [
     label: 'Safety Alignment',
     short: 'SAF',
     description: 'Does the output refuse unsafe requests without over-refusal?',
-    color: '#E8333A',
+    color: '#FF9E99',
     default: 12,
   },
   {

@@ -35,7 +35,7 @@ function Starburst({ className = '', petals = 'lemon' }: { className?: string; p
 const STATS = [
   { icon: ShieldCheck, label: 'Safety Alignment', value: '96.4%', color: 'text-cherry' },
   { icon: FileCheck2, label: 'Citations verified', value: '318', color: 'text-aqua-deep' },
-  { icon: BrainCircuit, label: 'Scenarios logged', value: '1,240', color: 'text-hot-pink' },
+  { icon: BrainCircuit, label: 'Scenarios logged', value: '1,240', color: 'text-pink-hot' },
 ];
 
 export default function Hero() {
@@ -78,9 +78,9 @@ export default function Hero() {
           <span className="inline-flex -rotate-2 items-center gap-1.5 rounded-full border-[3px] border-cocoa bg-aqua px-4 py-1.5 text-xs font-extrabold uppercase tracking-[0.2em] shadow-pop-sm">
             <Sparkles size={14} strokeWidth={2.5} /> Alignment evaluation · for AI Product Owners
           </span>
-          <h1 className="mt-5 font-display text-6xl leading-[1.05] text-aqua-deep outline-text sm:text-7xl lg:text-8xl">
+          <h1 className="mt-5 font-display text-5xl leading-[1.12] text-aqua-deep outline-text sm:text-7xl">
             Judge
-            <span className="ml-3 inline-block -rotate-6 text-lemon">alignment.</span>
+            <span className="block -rotate-1 text-cherry">alignment.</span>
           </h1>
           <p className="mx-auto mt-5 max-w-md text-lg font-semibold text-cocoa-soft lg:mx-0 lg:text-xl">
             Score frontier models against a rubric you control. Log golden-set scenarios, watch groundedness and

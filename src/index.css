@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Shrikhand&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,700&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -85,3 +83,65 @@
     transition: width 0.9s cubic-bezier(0.22, 1, 0.36, 1);
   }
 }
+
+/* Batch 4 UI/UX and theme audit. Google Fonts removed: it was blocked by
+   font-src 'self' data: anyway, so the design now uses system stacks. */
+:root { color-scheme: light; }
+[data-theme="dark"] { color-scheme: dark; }
+html, body { max-width: 100%; overflow-x: clip; }
+body { overflow-wrap: break-word; }
+*, *::before, *::after { box-sizing: border-box; }
+button, a, input, select, textarea, summary { min-height: 44px; }
+:focus-visible { outline: 3px solid #0f766e; outline-offset: 2px; }
+.font-display { font-family: ui-rounded, 'Arial Rounded MT Bold', system-ui, sans-serif; font-weight: 800; letter-spacing: .01em; }
+.rubric-slider { min-height: 44px; background: transparent; border: 0; }
+.theme-toggle { cursor: pointer; }
+/* Light-theme AA fixes. */
+.text-cocoa-fade { color: #6b4a36 !important; }
+.text-aqua-deep { color: #0f766e !important; }
+.text-tangerine-deep { color: #9a3412 !important; }
+.text-cherry, .text-cherry-deep { color: #b91c1c !important; }
+.text-pink-hot { color: #b3125f !important; }
+.bg-cherry { background-color: #c4272e !important; }
+.bg-aqua { background-color: #2aa7a7 !important; }
+.text-cream\/70, .text-cream\/75, .text-cream\/60, .text-cream\/80, .text-cream\/85 { color: #fff4e2 !important; }
+/* Dark theme: deep cocoa surfaces, cream text, pop colours kept as accents.
+   Colourful section bands (aqua, lemon) stay, their cards go dark. */
+[data-theme="dark"] body { background: #1d110a; color: #fff4e2; }
+[data-theme="dark"] .bg-cream, [data-theme="dark"] .bg-cream-dark, [data-theme="dark"] .bg-cream-deep { background-color: #2a1a10 !important; }
+[data-theme="dark"] .bg-white, [data-theme="dark"] .bg-white\/60 { background-color: #38251a !important; }
+[data-theme="dark"] .bg-cream\/50, [data-theme="dark"] .bg-cream\/80, [data-theme="dark"] .bg-cream\/95 { background-color: #2a1a10 !important; }
+[data-theme="dark"] .text-cocoa, [data-theme="dark"] .text-cocoa-soft, [data-theme="dark"] .text-cocoa-fade { color: #fff4e2 !important; }
+[data-theme="dark"] .border-cocoa { border-color: #f5ddb8 !important; }
+[data-theme="dark"] .card-pop, [data-theme="dark"] .pill-btn { box-shadow: 4px 4px 0 0 #000000 !important; }
+[data-theme="dark"] .bg-cocoa { background-color: #120a06 !important; }
+[data-theme="dark"] .text-aqua-deep { color: #5eead4 !important; }
+[data-theme="dark"] .text-cherry, [data-theme="dark"] .text-cherry-deep { color: #fda4af !important; }
+[data-theme="dark"] .text-pink-hot { color: #ff8fc0 !important; }
+[data-theme="dark"] .text-tangerine-deep { color: #fdba74 !important; }
+[data-theme="dark"] .bg-lemon, [data-theme="dark"] .bg-aqua, [data-theme="dark"] .bg-tangerine { color: #3a2318 !important; }
+[data-theme="dark"] .bg-lemon .text-cocoa, [data-theme="dark"] .bg-aqua .text-cocoa,
+[data-theme="dark"] .bg-lemon .text-cocoa-soft, [data-theme="dark"] .bg-aqua .text-cocoa-soft,
+[data-theme="dark"] .bg-lemon .text-cocoa-fade, [data-theme="dark"] .bg-aqua .text-cocoa-fade,
+[data-theme="dark"] .bg-lemon .text-aqua-deep, [data-theme="dark"] .bg-aqua .text-white { color: #3a2318 !important; }
+[data-theme="dark"] .bg-aqua .bg-cream, [data-theme="dark"] .bg-lemon .bg-cream,
+[data-theme="dark"] .bg-aqua .bg-white, [data-theme="dark"] .bg-lemon .bg-white { background-color: #fff4e2 !important; }
+[data-theme="dark"] .bg-aqua .bg-cream .text-cocoa, [data-theme="dark"] .bg-lemon .bg-cream .text-cocoa,
+[data-theme="dark"] .bg-aqua .bg-white .text-cocoa, [data-theme="dark"] .bg-lemon .bg-white .text-cocoa,
+[data-theme="dark"] .bg-aqua .bg-cream .text-cocoa-fade, [data-theme="dark"] .bg-lemon .bg-cream .text-cocoa-fade,
+[data-theme="dark"] .bg-aqua .bg-white .text-cocoa-fade, [data-theme="dark"] .bg-lemon .bg-white .text-cocoa-fade,
+[data-theme="dark"] .bg-aqua .bg-white .text-cherry, [data-theme="dark"] .bg-lemon .bg-white .text-aqua-deep { color: #3a2318 !important; }
+[data-theme="dark"] input[type="number"] { background-color: #fff4e2 !important; color: #3a2318 !important; }
+[data-theme="dark"] .outline-text { -webkit-text-stroke-color: #120a06; }
+[data-theme="dark"] .checkerboard { background-image: repeating-conic-gradient(#f5ddb8 0% 25%, #2a1a10 0% 50%); }
+[data-theme="dark"] .checkerboard-pink { background-image: repeating-conic-gradient(#ff4fa3 0% 25%, #2a1a10 0% 50%); }
+[data-theme="dark"] :focus-visible { outline-color: #5eead4; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
+
+.bg-cocoa .text-pink-hot { color: #ff8fc0 !important; }
+[data-theme="dark"] .bg-aqua-soft { background-color: #134e4a !important; }
+[data-theme="dark"] .bg-aqua .bg-cream .text-aqua-deep, [data-theme="dark"] .bg-lemon .bg-cream .text-aqua-deep { color: #0f766e !important; }
+[data-theme="dark"] .bg-aqua .bg-cream .text-cherry, [data-theme="dark"] .bg-lemon .bg-cream .text-cherry { color: #b91c1c !important; }

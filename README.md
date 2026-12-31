@@ -22,6 +22,7 @@ Teams evaluating agents for internal or customer-facing use who need a repeatabl
 - Groundedness and citation accuracy signals, watched over time.
 - Alignment and safety scorecard, so the weakest signal is visible first.
 - Compare runs after a change, instead of relying on memory.
+- Light and dark themes (saved choice wins, else your system setting), WCAG AA text in both, typed rubric weights limited to 0 to 100 with a plain-English note, and stored weights and results repaired on load.
 
 ## What to try first
 

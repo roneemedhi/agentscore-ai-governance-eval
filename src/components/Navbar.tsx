@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Menu, X, Gauge } from 'lucide-react';
+import ThemeToggle from './ThemeToggle';
 
 const LINKS = [
   { label: 'Rubric', href: '#rubric' },
@@ -55,10 +56,12 @@ export default function Navbar() {
                 {link.label}
               </a>
             ))}
+            <span className="ml-3"><ThemeToggle /></span>
             <a href="#metrics" className="pill-btn ml-3 bg-cherry text-white text-sm !px-5 !py-2.5">
               Run Eval
             </a>
           </div>
+          <span className="lg:hidden"><ThemeToggle /></span>
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}

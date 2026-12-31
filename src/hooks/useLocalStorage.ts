@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useState } from 'react';
 
-export function useLocalStorage<T>(key: string, initial: T) {
+export function useLocalStorage<T>(key: string, initial: T, sanitize?: (value: unknown) => T) {
   const [value, setValue] = useState<T>(() => {
     if (typeof window === 'undefined') return initial;
     try {
       const raw = window.localStorage.getItem(key);
-      return raw !== null ? (JSON.parse(raw) as T) : initial;
+      if (raw === null) return initial;
+      const parsed: unknown = JSON.parse(raw);
+      return sanitize ? sanitize(parsed) : (parsed as T);
     } catch {
       return initial;
     }

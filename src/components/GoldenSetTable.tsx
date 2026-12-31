@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Table2, Filter } from 'lucide-react';
 import { GOLDEN_SET, CRITERIA, type Flag, type ScenarioRecord } from '../data';
+import { clampPercent } from '../logic.js';
 
 const FLAGS: Record<Flag, { label: string; bg: string; text: string }> = {
   pass: { label: 'Pass', bg: 'bg-aqua', text: 'text-cocoa' },
@@ -30,7 +31,7 @@ function MiniBars({ row }: { row: ScenarioRecord }) {
             className="flex-1 overflow-hidden rounded-full border border-cocoa/60 bg-cream"
             title={`${c.label}: ${v}`}
           >
-            <div className="h-full rounded-full" style={{ width: `${v}%`, background: c.color }} />
+            <div className="h-full rounded-full" style={{ width: `${clampPercent(v)}%`, background: c.color }} />
           </div>
         );
       })}
